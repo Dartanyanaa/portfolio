@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Darja Grištšuk Portfolio</title>
+<meta name="description" content="Project page by Darja Grištšuk." />
+
+<!-- Web fonts (shared with index.html) -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" id="favicon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==" />
+</head>
+<body>
+
+<!-- Header (navigation returns to index.html) -->
+<header class="head">
+  <a href="index.html" class="brand">Darja Grištšuk</a>
+  <div class="head-right">
+    <nav class="nav" id="nav">
+      <a href="index.html#about">About</a>
+      <a href="index.html#work">Work</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="res/cv.pdf" target="_blank" rel="noopener" class="btn btn-sm">CV</a>
+    </nav>
+    <button class="theme-btn" id="theme" aria-label="Toggle dark mode" aria-pressed="false">
+      <svg class="ic ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
+      <svg class="ic ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+    </button>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<!-- Sample case-study layout. Placeholder text, numbers and images
+     stand in for real project content. -->
+<main id="top">
+
+  <a href="index.html#work" class="back">← Back to work</a>
+
+  <!-- Case-study header -->
+  <section class="case-hero">
+    <span class="tag tag-teal">Category</span>
+    <h1>Project title</h1>
+    <p class="summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+    <!-- Project meta: role, team, timeline, tools -->
+    <div class="case-meta">
+      <div><p class="k">My role</p><p class="v">Player Researcher</p></div>
+      <div><p class="k">Team</p><p class="v">5 people</p></div>
+      <div><p class="k">Timeline</p><p class="v">6 weeks</p></div>
+      <div><p class="k">Tools</p><p class="v">Figma, Miro, Sheets</p></div>
+    </div>
+  </section>
+
+  <!-- Cover image -->
+  <div class="cover"><span>Image</span></div>
+
+  <!-- Key statistics -->
+  <div class="stats">
+    <div class="stat"><div class="num">32</div><div class="cap">Participants</div></div>
+    <div class="stat"><div class="num">4</div><div class="cap">Test sessions</div></div>
+    <div class="stat"><div class="num">18</div><div class="cap">Questions</div></div>
+  </div>
+
+  <!-- Written content -->
+  <div class="case-body">
+
+    <h2>Overview</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.</p>
+
+    <h2>What I did</h2>
+    <ol class="steps">
+      <li><b>Lorem ipsum.</b> Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</li>
+      <li><b>Dolor sit amet.</b> Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</li>
+      <li><b>Tempor incididunt.</b> Duis aute irure dolor in reprehenderit in voluptate velit esse.</li>
+    </ol>
+
+  </div>
+
+  <!-- Image gallery -->
+  <div class="gallery">
+    <div class="ph"><span>Image</span></div>
+    <div class="ph"><span>Image</span></div>
+  </div>
+
+  <div class="case-body">
+    <h2>Outcome</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit.</p>
+  </div>
+
+  <!-- Next-project link -->
+  <nav class="case-next">
+    <span class="lbl">Next project</span>
+    <a href="index.html#work" class="title">Next project →</a>
+  </nav>
+
+</main>
+
+<footer class="foot">
+  <span>© <span id="yr"></span> Darja Grištšuk</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
